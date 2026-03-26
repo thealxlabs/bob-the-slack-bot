@@ -1,0 +1,9 @@
+{
+  "name": "bob",
+  "private": true,
+  "workspaces": ["bot", "dashboard"],
+  "scripts": {
+    "bot": "npm run dev --workspace=bot",
+    "dashboard": "npm run dev --workspace=dashboard"
+  }
+}
